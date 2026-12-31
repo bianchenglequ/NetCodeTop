@@ -14,3 +14,4 @@
 | Windows-Auto-Night-Mode | 7.6KStar的Windows主题自动切换.Net开源项目 | [https://github.com/AutoDarkMode/Windows-Auto-Night-Mode](https://github.com/AutoDarkMode/Windows-Auto-Night-Mode) |
 | Bulk-Crap-Uninstaller | 高效卸载，轻松管理你的应用程序的.Net开源工具 | [https://github.com/Klocman/Bulk-Crap-Uninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) |
 | ImageGlass | 基于C#开发的轻量级、多功能的图像查看器 | [https://github.com/d2phap/ImageGlass](https://github.com/d2phap/ImageGlass) |
+| AudioGrab | 基于 .NET 10（WinForms + WPF）的 Windows 开源视频转 MP3 工具，支持批量队列、失败重试和提取前剪辑 | [https://github.com/Yang-YTY123/audiograb-video-audio-extractor](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) |
